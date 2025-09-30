@@ -1,0 +1,35 @@
+[2.768s] Invoking command in '/home/user/ros2_ws/src/image_pub': PYTHONPATH=/home/user/ros2_ws/build/image_pub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/ros2_ws/install/image_pub/lib/python3.10/site-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/image_pub build --build-base /home/user/ros2_ws/build/image_pub/build install --record /home/user/ros2_ws/build/image_pub/install.log --single-version-externally-managed install_data
+[3.356s] /usr/local/lib/python3.10/dist-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[3.356s]   warnings.warn(msg)
+[3.749s] running egg_info
+[3.782s] creating ../../build/image_pub/image_pub.egg-info
+[3.784s] writing ../../build/image_pub/image_pub.egg-info/PKG-INFO
+[3.785s] writing dependency_links to ../../build/image_pub/image_pub.egg-info/dependency_links.txt
+[3.785s] writing entry points to ../../build/image_pub/image_pub.egg-info/entry_points.txt
+[3.786s] writing requirements to ../../build/image_pub/image_pub.egg-info/requires.txt
+[3.786s] writing top-level names to ../../build/image_pub/image_pub.egg-info/top_level.txt
+[3.786s] writing manifest file '../../build/image_pub/image_pub.egg-info/SOURCES.txt'
+[3.959s] reading manifest file '../../build/image_pub/image_pub.egg-info/SOURCES.txt'
+[3.961s] writing manifest file '../../build/image_pub/image_pub.egg-info/SOURCES.txt'
+[3.961s] running build
+[3.961s] running build_py
+[3.962s] creating /home/user/ros2_ws/build/image_pub/build/lib/image_pub
+[3.962s] copying image_pub/__init__.py -> /home/user/ros2_ws/build/image_pub/build/lib/image_pub
+[3.962s] copying image_pub/image_pub_node.py -> /home/user/ros2_ws/build/image_pub/build/lib/image_pub
+[3.963s] running install
+[3.969s] running install_lib
+[4.054s] creating /home/user/ros2_ws/install/image_pub/lib/python3.10/site-packages/image_pub
+[4.054s] copying /home/user/ros2_ws/build/image_pub/build/lib/image_pub/__init__.py -> /home/user/ros2_ws/install/image_pub/lib/python3.10/site-packages/image_pub
+[4.054s] copying /home/user/ros2_ws/build/image_pub/build/lib/image_pub/image_pub_node.py -> /home/user/ros2_ws/install/image_pub/lib/python3.10/site-packages/image_pub
+[4.055s] byte-compiling /home/user/ros2_ws/install/image_pub/lib/python3.10/site-packages/image_pub/__init__.py to __init__.cpython-310.pyc
+[4.055s] byte-compiling /home/user/ros2_ws/install/image_pub/lib/python3.10/site-packages/image_pub/image_pub_node.py to image_pub_node.cpython-310.pyc
+[4.057s] running install_data
+[4.058s] creating /home/user/ros2_ws/install/image_pub/share/ament_index/resource_index/packages
+[4.059s] copying resource/image_pub -> /home/user/ros2_ws/install/image_pub/share/ament_index/resource_index/packages
+[4.059s] copying package.xml -> /home/user/ros2_ws/install/image_pub/share/image_pub
+[4.060s] running install_egg_info
+[4.151s] Copying ../../build/image_pub/image_pub.egg-info to /home/user/ros2_ws/install/image_pub/lib/python3.10/site-packages/image_pub-0.0.0-py3.10.egg-info
+[4.152s] running install_scripts
+[4.691s] Installing image_pub_node script to /home/user/ros2_ws/install/image_pub/lib/image_pub
+[4.691s] writing list of installed files to '/home/user/ros2_ws/build/image_pub/install.log'
+[4.849s] Invoked command in '/home/user/ros2_ws/src/image_pub' returned '0': PYTHONPATH=/home/user/ros2_ws/build/image_pub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/ros2_ws/install/image_pub/lib/python3.10/site-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/image_pub build --build-base /home/user/ros2_ws/build/image_pub/build install --record /home/user/ros2_ws/build/image_pub/install.log --single-version-externally-managed install_data

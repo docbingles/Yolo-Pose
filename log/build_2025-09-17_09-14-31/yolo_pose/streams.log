@@ -1,0 +1,35 @@
+[1.546s] Invoking command in '/home/user/ros2_ws/src/yolo_pose': PYTHONPATH=/home/user/ros2_ws/build/yolo_pose/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/ros2_ws/install/yolo_pose/lib/python3.10/site-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/yolo_pose build --build-base /home/user/ros2_ws/build/yolo_pose/build install --record /home/user/ros2_ws/build/yolo_pose/install.log --single-version-externally-managed install_data
+[1.884s] /usr/local/lib/python3.10/dist-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[1.884s]   warnings.warn(msg)
+[2.085s] running egg_info
+[2.119s] creating ../../build/yolo_pose/yolo_pose.egg-info
+[2.120s] writing ../../build/yolo_pose/yolo_pose.egg-info/PKG-INFO
+[2.120s] writing dependency_links to ../../build/yolo_pose/yolo_pose.egg-info/dependency_links.txt
+[2.121s] writing entry points to ../../build/yolo_pose/yolo_pose.egg-info/entry_points.txt
+[2.121s] writing requirements to ../../build/yolo_pose/yolo_pose.egg-info/requires.txt
+[2.121s] writing top-level names to ../../build/yolo_pose/yolo_pose.egg-info/top_level.txt
+[2.121s] writing manifest file '../../build/yolo_pose/yolo_pose.egg-info/SOURCES.txt'
+[2.191s] reading manifest file '../../build/yolo_pose/yolo_pose.egg-info/SOURCES.txt'
+[2.192s] writing manifest file '../../build/yolo_pose/yolo_pose.egg-info/SOURCES.txt'
+[2.193s] running build
+[2.193s] running build_py
+[2.193s] creating /home/user/ros2_ws/build/yolo_pose/build/lib/yolo_pose
+[2.193s] copying yolo_pose/__init__.py -> /home/user/ros2_ws/build/yolo_pose/build/lib/yolo_pose
+[2.193s] copying yolo_pose/yolo_pose_node.py -> /home/user/ros2_ws/build/yolo_pose/build/lib/yolo_pose
+[2.194s] running install
+[2.203s] running install_lib
+[2.234s] creating /home/user/ros2_ws/install/yolo_pose/lib/python3.10/site-packages/yolo_pose
+[2.234s] copying /home/user/ros2_ws/build/yolo_pose/build/lib/yolo_pose/__init__.py -> /home/user/ros2_ws/install/yolo_pose/lib/python3.10/site-packages/yolo_pose
+[2.234s] copying /home/user/ros2_ws/build/yolo_pose/build/lib/yolo_pose/yolo_pose_node.py -> /home/user/ros2_ws/install/yolo_pose/lib/python3.10/site-packages/yolo_pose
+[2.235s] byte-compiling /home/user/ros2_ws/install/yolo_pose/lib/python3.10/site-packages/yolo_pose/__init__.py to __init__.cpython-310.pyc
+[2.236s] byte-compiling /home/user/ros2_ws/install/yolo_pose/lib/python3.10/site-packages/yolo_pose/yolo_pose_node.py to yolo_pose_node.cpython-310.pyc
+[2.237s] running install_data
+[2.237s] creating /home/user/ros2_ws/install/yolo_pose/share/ament_index/resource_index/packages
+[2.237s] copying resource/yolo_pose -> /home/user/ros2_ws/install/yolo_pose/share/ament_index/resource_index/packages
+[2.237s] copying package.xml -> /home/user/ros2_ws/install/yolo_pose/share/yolo_pose
+[2.238s] running install_egg_info
+[2.273s] Copying ../../build/yolo_pose/yolo_pose.egg-info to /home/user/ros2_ws/install/yolo_pose/lib/python3.10/site-packages/yolo_pose-0.0.0-py3.10.egg-info
+[2.274s] running install_scripts
+[2.560s] Installing yolo_pose_node script to /home/user/ros2_ws/install/yolo_pose/lib/yolo_pose
+[2.560s] writing list of installed files to '/home/user/ros2_ws/build/yolo_pose/install.log'
+[2.610s] Invoked command in '/home/user/ros2_ws/src/yolo_pose' returned '0': PYTHONPATH=/home/user/ros2_ws/build/yolo_pose/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/ros2_ws/install/yolo_pose/lib/python3.10/site-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/yolo_pose build --build-base /home/user/ros2_ws/build/yolo_pose/build install --record /home/user/ros2_ws/build/yolo_pose/install.log --single-version-externally-managed install_data
